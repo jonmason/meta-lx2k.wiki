@@ -27,7 +27,9 @@ Solidrun has a list of errata [here](https://developer.solid-run.com/knowledge-b
 Since the system does not appear to come flashed with a known working version of firmware, you will need to use the microSD slot to boot.  On the microSD card, flash with the firmware image.  The image is tiny (<50M).
 I sloppily made a Yocto layer to build the SD card image (and bootable Linux image).  It can be found at [https://github.com/jonmason/meta-lx2k](https://github.com/jonmason/meta-lx2k)
 
-## Miscellaneous 
+## Miscellaneous
+The Solidrun Honeycomb LX2K User manual can be found [here](https://developer.solid-run.com/knowledge-base/lx2160a-cex7-user-manual/)
+
 If you have a 3D printer, I designed a back-plate to help make the case look a little more polished.  It can be found at [https://www.thingiverse.com/thing:3994271](https://www.thingiverse.com/thing:3994271)
 
 There is a Honeycomb users mailing list, to help facilitate the spread of up-to-date information.  It's at [http://lists.infradead.org/mailman/listinfo/honeycomb-users](http://lists.infradead.org/mailman/listinfo/honeycomb-users)
