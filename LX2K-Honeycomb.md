@@ -34,6 +34,8 @@ If you have a 3D printer, I designed a back-plate to help make the case look a l
 
 There is a Honeycomb users mailing list, to help facilitate the spread of up-to-date information.  It's at [http://lists.infradead.org/mailman/listinfo/honeycomb-users](http://lists.infradead.org/mailman/listinfo/honeycomb-users)
 
+The Solidrun image build scripts can be found [here](https://github.com/SolidRun/lx2160a_build.git)
+
 ## Personal ToDo
 1. Run CPU benchmarks on system (via NVME drive)
 2. Test 10G SFP+
